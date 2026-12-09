@@ -1,0 +1,13 @@
+interface:
+  display_name: 解题复习 PDF
+  short_description: 把当前会话的原题、标准解答、公式与知识点整理成可打印复习 PDF
+  brand_color: '#2F5DA8'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

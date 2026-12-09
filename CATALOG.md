@@ -45,6 +45,8 @@
 | Skill | 来源类型 | 使用状态 | 标签 | 来源记录 |
 | --- | --- | --- | --- | --- |
 | [challenge-cup-plan-reviewer](skills/education/challenge-cup-plan-reviewer/) | 用户提供（作者待核实） | 已收录 | 挑战杯、创业计划竞赛、商业计划书、合规审查、证据链 | [SOURCE.md](skills/education/challenge-cup-plan-reviewer/SOURCE.md) |
+| [course-tutor](skills/education/course-tutor/) | 用户提供（作者待核实） | 已收录 | 课件重构、系统教学、知识地图、原图与示意图、PDF 教学讲义 | [SOURCE.md](skills/education/course-tutor/SOURCE.md) |
+| [solved-problem-review-pdf](skills/education/solved-problem-review-pdf/) | 用户提供（作者待核实） | 已收录 | 作业复习、原题截图、标准解答、公式总表、辅助解题图、PDF 复习讲义 | [SOURCE.md](skills/education/solved-problem-review-pdf/SOURCE.md) |
 
 ## 设计与创作
 

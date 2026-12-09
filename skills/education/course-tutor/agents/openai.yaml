@@ -1,0 +1,13 @@
+interface:
+  display_name: Course Tutor
+  short_description: Turn specified courseware into structured teaching and a verified
+    PDF study handout.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
