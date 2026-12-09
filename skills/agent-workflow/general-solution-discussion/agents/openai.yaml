@@ -1,0 +1,14 @@
+interface:
+  display_name: general solution discussion
+  short_description: Use when a user is exploring, comparing, planning, or refining
+    a non-trivial solution and important goals, constraints, alternatives, risks,
+    or dependencies remain unsettled.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

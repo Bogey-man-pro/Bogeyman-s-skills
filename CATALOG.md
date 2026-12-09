@@ -17,8 +17,7 @@
 
 | Skill | 来源类型 | 使用状态 | 标签 | 来源记录 |
 | --- | --- | --- | --- | --- |
-
-暂未收录。
+| [general-solution-discussion](skills/agent-workflow/general-solution-discussion/) | 用户提供（作者待核实） | 已收录 | 方案讨论、决策分析、路线比较、风险权衡、Agent 协作 | [SOURCE.md](skills/agent-workflow/general-solution-discussion/SOURCE.md) |
 
 ## 写作与文本处理
 

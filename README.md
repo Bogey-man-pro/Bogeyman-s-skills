@@ -6,6 +6,12 @@ A collection of practical skills for everyday life, study, and work.
 
 ## 已收录 Skills
 
+### Agent 工作流
+
+| Skill | 用途简介 |
+| --- | --- |
+| [general-solution-discussion](skills/agent-workflow/general-solution-discussion/) | 适合讨论尚未定型的复杂方案。AI 先梳理目标、约束和关键假设，比较可行路线并给出推荐，自主处理有依据的低风险细节，只在重要分歧需要裁决时向用户提问，最终整理出一致、明确的方案。 |
+
 ### 教育与学习
 
 | Skill | 用途简介 |
