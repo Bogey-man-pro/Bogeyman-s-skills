@@ -44,8 +44,7 @@
 
 | Skill | 来源类型 | 使用状态 | 标签 | 来源记录 |
 | --- | --- | --- | --- | --- |
-
-暂未收录。
+| [challenge-cup-plan-reviewer](skills/education/challenge-cup-plan-reviewer/) | 用户提供（作者待核实） | 已收录 | 挑战杯、创业计划竞赛、商业计划书、合规审查、证据链 | [SOURCE.md](skills/education/challenge-cup-plan-reviewer/SOURCE.md) |
 
 ## 设计与创作
 
